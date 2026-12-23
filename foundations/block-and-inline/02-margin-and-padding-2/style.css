@@ -6,7 +6,12 @@ body {
 .card {
   width: 400px;
   background: white;
-  margin: 16px auto;
+  margin: 10px auto;
+  padding: 10px;
+}
+
+h1{
+  margin-bottom: 10px;
 }
 
 .title,
@@ -15,6 +20,15 @@ body {
   background: dodgerblue;
 }
 
+.button-container{
+  padding: 10px;
+  text-align: center;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
 button {
   background: white;
+  display: block;
+  margin: 0 auto;
 }
